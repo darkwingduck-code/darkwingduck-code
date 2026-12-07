@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="320" viewBox="0 0 520 320" role="img" aria-labelledby="activity-title activity-desc">
 <title id="activity-title">Committed code activity by language</title>
-<desc id="activity-desc">Aggregate public and private activity from 2026-10-31 → 2026-11-30.</desc>
+<desc id="activity-desc">Aggregate public and private activity from 2026-11-07 → 2026-12-07.</desc>
 <style>
 .card{fill:#fff;stroke:#d0d7de}.title{font:600 18px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#1f2328}.metric{font:700 22px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#1f2328}.label{font:600 13px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#1f2328}.subtitle,.value,.footer{font:12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#656d76}@media(prefers-color-scheme:dark){.card{fill:#0d1117;stroke:#30363d}.title,.metric,.label{fill:#e6edf3}.subtitle,.value,.footer{fill:#8b949e}}
 </style>
 <rect class="card" x=".5" y=".5" width="519" height="319" rx="10"/>
 <text x="24" y="34" class="title">Committed code activity</text>
 <text x="24" y="55" class="subtitle">Public + private aggregate · forks and archives excluded</text>
-<text x="24" y="86" class="metric">+89</text><text x="158" y="86" class="metric">−14</text>
+<text x="24" y="86" class="metric">+0</text><text x="158" y="86" class="metric">−0</text>
 <text x="24" y="104" class="subtitle">lines added</text><text x="158" y="104" class="subtitle">lines deleted</text>
-<circle cx="30" cy="125" r="5" fill="#8B949E"/><text x="43" y="130" class="label">Other</text><text x="490" y="130" text-anchor="end" class="value">+89 / -14</text>
-<text x="24" y="300" class="footer">Period: 2026-10-31 → 2026-11-30 · committed diff lines, not keystrokes</text>
+
+<text x="24" y="300" class="footer">Period: 2026-11-07 → 2026-12-07 · committed diff lines, not keystrokes</text>
 </svg>
