@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="320" viewBox="0 0 520 320" role="img" aria-labelledby="activity-title activity-desc">
 <title id="activity-title">Committed code activity by language</title>
-<desc id="activity-desc">Aggregate public and private activity from 2026-11-07 → 2026-12-07.</desc>
+<desc id="activity-desc">Aggregate public and private activity from 2026-11-07 through 2026-12-07.</desc>
 <style>
 .card{fill:#fff;stroke:#d0d7de}.title{font:600 18px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#1f2328}.metric{font:700 22px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#1f2328}.label{font:600 13px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#1f2328}.subtitle,.value,.footer{font:12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#656d76}@media(prefers-color-scheme:dark){.card{fill:#0d1117;stroke:#30363d}.title,.metric,.label{fill:#e6edf3}.subtitle,.value,.footer{fill:#8b949e}}
 </style>
